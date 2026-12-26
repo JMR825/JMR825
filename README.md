@@ -140,19 +140,3 @@ An AI-enabled application focused on civic participation, public issues and inte
 
 ---
 
-# 📊 What I'm Currently Working On
-
-```text
-                    SOFTWARE ENGINEERING
-                           │
-             ┌─────────────┼─────────────┐
-             │             │             │
-           C++            SQL          Python
-             │             │             │
-            DSA       Databases        ML/AI
-             │                           │
-             └─────────────┬─────────────┘
-                           │
-                         React
-                           │
-                    AI-powered Apps
